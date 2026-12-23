@@ -1,0 +1,17 @@
+# Build & Gradle caches
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+
+# Security: NEVER commit private signing keystores to a public repository
+*.jks
+*.keystore
+*.key
+
+# IDE files
+.idea/
+*.iml
+.DS_Store
