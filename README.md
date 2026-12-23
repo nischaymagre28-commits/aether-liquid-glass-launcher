@@ -8,7 +8,9 @@ Tested and optimized for **Android 8.0 through Android 17** (`minSdk 26`, `targe
 
 ## Download APK
 
-Grab the latest signed **`LiquidGlassLauncher.apk`** (`5.9 MB`, APK Signature Scheme v2) from the **[Releases page](https://github.com/nischaymagre28-commits/aether-liquid-glass-launcher/releases)**.
+**Direct Download (`5.9 MB`, signed APK v2):** **[LiquidGlassLauncher-v1.0.0.apk](https://github.com/nischaymagre28-commits/aether-liquid-glass-launcher/raw/main/releases/LiquidGlassLauncher-v1.0.0.apk)**
+
+You can also browse the **[Releases page](https://github.com/nischaymagre28-commits/aether-liquid-glass-launcher/releases)** or [`releases/`](releases/).
 
 **SHA-256 (`v1.0.0`):** `7339f85efd9be70df313e0a7f1c4f0d5b111749298f7e02d54d5ec8414118d2a`
 

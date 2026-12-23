@@ -4,6 +4,7 @@ build/
 app/build/
 local.properties
 *.apk
+!releases/*.apk
 *.aab
 
 # Security: NEVER commit private signing keystores to a public repository
